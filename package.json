@@ -1,0 +1,27 @@
+{
+  "name": "ts-agent-starter",
+  "version": "0.1.0",
+  "description": "A minimal, dependency-free TypeScript framework for building tool-calling AI agents.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "llm",
+    "tool-calling",
+    "function-calling",
+    "typescript",
+    "openai"
+  ],
+  "author": "Eduard Kondratyev",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.5.0",
+    "typescript": "^5.6.0"
+  }
+}
